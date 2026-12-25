@@ -177,9 +177,7 @@ body,
 }
 
 .wr-winner {
-  position: absolute;
-  top: -1.8rem;
-  right: 0;
+  align-self: center;
   background: var(--mesh-accent);
   color: #1a1a1a;
   font-size: 0.7rem;
